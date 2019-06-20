@@ -13,6 +13,39 @@ does much more than that! It provides a fluent API which makes your code readabl
 
 Basic requirements and steps to start using TestUI
 
+First to start using it you can include it as a dependency in your pom.xml using jitpack:
+
+```
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+     </repositories>
+     
+      <dependencies>
+             <dependency>
+                 <groupId>com.github.testdevlab</groupId>
+                 <artifactId>TestUI</artifactId>
+                 <version>master-SNAPSHOT</version>
+             </dependency>
+      </dependencies>
+```
+
+In version you can use `master-SNAPSHOT` or the last commit reference to get the latest update.
+
+If you are using gradle:
+
+```
+repositories {
+            maven { url 'https://jitpack.io' }
+        }
+		
+dependencies {
+        implementation 'com.github.testdevlab:TestUI:master-SNAPSHOT'
+    }
+```
+
 ### Setup
 
 The framework is based on Java, therefore you will need to **install Java 8 or above**.
