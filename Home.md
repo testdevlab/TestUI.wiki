@@ -116,3 +116,14 @@ IOS browser as JUnit test case:
         E(byXpath("//input[@name='email']")).getSafariFacebookEmailDiv().click();
     }
 </pre>
+
+One Liner code JUnit test case:
+
+<pre>
+    @Test
+    public void testIOSBrowserOneLine() {
+        Configuration.iOSTesting = true;
+        open("https://www.facebook.com")
+           .setElement(byXpath("//input[@name='email']")).getSafariFacebookEmailDiv().click();
+    }
+</pre>
