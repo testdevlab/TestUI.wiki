@@ -26,7 +26,11 @@ element.click()
 </pre>
 
 <pre>
-element.sendKeys()
+element.sendKeys(String value)
+</pre>
+
+<pre>
+element.setValueJs(String value)/setValueJs(String value, boolean clickBeforeSetValue)
 </pre>
 
 <pre>
@@ -42,7 +46,9 @@ element.getAttribute("attribute")
 </pre>
 
 <pre>
-element.scrollIntoView()
+element.scrollTo(). ( view() , click() , view(String JavaScript_Options_for_scrollIntoView_method) , 
+customSwipeUp(int PixelGap, int numberOfSwipes) , customSwipeDown(int PixelGap, int numberOfSwipes),
+ swipeLeft(int PixelGap, int startX, int startY) and swipeRigt(int PixelGap, int startX, int startY))
 </pre>
 
 <pre>
@@ -55,6 +61,14 @@ element.swipeLeft()
 
 <pre>
 element.swipeRight()
+</pre>
+
+<pre>
+element.executeJsOverElement(String script)
+</pre>
+
+<pre>
+element.executeJs(String var1, Object... var2);
 </pre>
 
 ### Element Assertion methods
