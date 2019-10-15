@@ -27,12 +27,12 @@ First to start using it you can include it as a dependency in your pom.xml using
              <dependency>
                  <groupId>com.github.testdevlab</groupId>
                  <artifactId>TestUI</artifactId>
-                 <version>master-SNAPSHOT</version>
+                 <version>1.0.1</version>
              </dependency>
       </dependencies>
 ```
 
-In version you can use `master-SNAPSHOT` or the last commit reference to get the latest update.
+In version you can use Version or the commit reference to get the latest update or a specific one.
 
 If you are using gradle:
 
@@ -42,7 +42,7 @@ repositories {
         }
 		
 dependencies {
-        implementation 'com.github.testdevlab:TestUI:master-SNAPSHOT'
+        implementation 'com.github.testdevlab:TestUI:1.0.1'
     }
 ```
 
