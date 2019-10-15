@@ -1,6 +1,6 @@
 ### FORKING FOR PARALLELISATION
 
-For now the only way to accomplish this task is by using multiple java runners, that will be forked by maven surefire plugin or failsafe plugin. This is because the framework uses some static variables (like for deviceName or version), and if you choose to use multi-threading, you will probably struggle with this.
+There are two ways to accomplish this task. The following one is by using multiple java runners, that will be forked by maven surefire plugin or failsafe plugin. This is method is easier to implement since static variables wont be share between forks, and if you choose to use multi-threading, you might struggle with this. In any case, the framework supports multithreading, and you can use this alternative (check cucumber built-in parallel execution).
 
 Then what you should do is first to set your pom with this two configuration options:
 
