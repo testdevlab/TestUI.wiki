@@ -1,5 +1,3 @@
-## Browser Testing
-
 With testUI you can test browsers in mobile devices and computers just by changing the boolean value of a single variable:
 
 <pre>
