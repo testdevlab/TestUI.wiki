@@ -3,7 +3,7 @@
 With testUI you can test browsers in mobile devices and computers just by changing the boolean value of a single variable:
 
 <pre>
-Configuration.automationType = Configuration.<IOS_PLATFORM|ANDROID_PLATFORM|DESKTOP_PLATFORM>;
+Configuration.automationType = Configuration.IOS_PLATFORM|ANDROID_PLATFORM|DESKTOP_PLATFORM;
 </pre>
 
 And then using:
