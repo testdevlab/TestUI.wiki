@@ -27,7 +27,7 @@ First to start using it you can include it as a dependency in your pom.xml using
              <dependency>
                  <groupId>com.github.testdevlab</groupId>
                  <artifactId>TestUI</artifactId>
-                 <version>1.0.1</version>
+                 <version>1.2.8</version>
              </dependency>
       </dependencies>
 ```
@@ -42,7 +42,7 @@ repositories {
         }
 		
 dependencies {
-        implementation 'com.github.testdevlab:TestUI:1.0.1'
+        implementation 'com.github.testdevlab:TestUI:1.2.8'
     }
 ```
 
@@ -74,6 +74,7 @@ Android app as a JUnit test case:
 <pre>
     @Test
     public void testAndroidApp() {
+        Configuration.automationType = Configuration.ANDROID_PLATFORM;
         Configuration.androidAppPath = "1188.apk";
         open();
         Ex("//android.widget.Button[@text=\"Catering\"]").given().waitFor(10).untilIsVisible().then().click();
@@ -87,6 +88,7 @@ Android browser as JUnit test case:
 <pre>
     @Test
     public void testAndroidBrowser() {
+        Configuration.automationType = Configuration.ANDROID_PLATFORM;
         open("https://www.google.com");
         E(byXpath("//input[@name='q']")).given().waitFor(5).untilIsVisible().then().sendKeys("TestUI");
         E(byXpath("//button[@class='Tg7LZd']")).given().waitFor(10).untilIsVisible().then().click();
@@ -98,7 +100,7 @@ IOS App as JUnit test case:
 <pre>
     @Test
     public void testIOSApp() {
-        Configuration.iOSTesting = true;
+        Configuration.automationType = Configuration.IOS_PLATFORM;
         Configuration.iOSVersion = "12.2";
         Configuration.iOSAppPath = "testapp.app";
         Configuration.iOSDeviceName = "iPhone 6";
@@ -111,7 +113,7 @@ IOS browser as JUnit test case:
 <pre>
     @Test
     public void testIOSBrowser() {
-        Configuration.iOSTesting = true;
+        Configuration.automationType = Configuration.IOS_PLATFORM;
         open("https://www.facebook.com");
         E(byXpath("//input[@name='email']")).getSafariFacebookEmailDiv().click();
     }
@@ -122,7 +124,7 @@ One Liner code JUnit test case:
 <pre>
     @Test
     public void testIOSBrowserOneLine() {
-        Configuration.iOSTesting = true;
+        Configuration.automationType = Configuration.IOS_PLATFORM;
         open("https://www.facebook.com")
            .setElement(byXpath("//input[@name='email']")).getSafariFacebookEmailDiv().click();
     }
